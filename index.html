@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Geometry Playground with Progressive Enhancement in Mind (WIP)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <geometry-playground>
+  <svg viewBox="-150 -150 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An interactive image of a square, made up with 4 inter-connected dots. Point A is in the top-left, point B is in the bottom right, point C is in the top right, point D is in the bottom left. There are lines AB, BC, AC, DA and DB. There are circles AB, AC, BC, CA, CB, AD.">
+    <g fill="none" stroke="currentColor">
+      
+      <circle id="c1" cx="-50" cy="-50" r="142" g-circledef="p1:p2" stroke="red" />
+      <circle id="c2" cx="-50" cy="-50" r="100" g-circledef="p1:p3" stroke="blue" />
+      <circle id="c3" cx="50" cy="50" r="100" g-circledef="p2:p3" stroke="blue" />
+      <circle id="c4" cx="50" cy="-50" r="100" g-circledef="p3:p1" stroke="purple" />
+      <circle id="c5" cx="-50" cy="50" r="100" g-circledef="p4:p2" stroke="purple" />
+      <circle id="c6" cx="-50" cy="-50" r="100" g-circledef="p1:p4" stroke="blue" />
+      
+      <circle id="p1" cx="-50" cy="-50" r="10" g-draggable />
+      <circle id="p2" cx="50" cy="50" r="10" g-draggable />
+      <circle id="p3" cx="50" cy="-50" r="10" g-draggable />
+      <circle id="p4" cx="-50" cy="50" r="10" g-draggable />
+      
+      <line x1="-50" y1="-50" x2="50" y2="50" g-linedef="p1:p2" />
+      <line x1="50" y1="50" x2="50" y2="-50" g-linedef="p2:p3" />
+      <line x1="-50" y1="-50" x2="50" y2="-50" g-linedef="p1:p3" />
+      <line x1="-50" y1="50" x2="-50" y2="-50" g-linedef="p4:p1" />
+      <line x1="-50" y1="50" x2="50" y2="50" g-linedef="p4:p2" />
+      
+    </g>
+  </svg>
+</geometry-playground>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
